@@ -200,18 +200,18 @@ function renderSlide(index) {
           ${slide.presenters}
         </p>
         <div class="title-teams-grid">
-          <div class="team-card" style="border-top: 3px solid var(--pear-green);">
-            <h4 style="color: var(--pear-green)">Pearadox</h4>
+          <div class="team-card pearadox">
+            <h4>Pearadox</h4>
             <div class="team-num">Team 5414</div>
             <p style="font-size: 0.8rem; color: var(--text-muted);">Pearland, TX</p>
           </div>
-          <div class="team-card" style="border-top: 3px solid #a855f7;">
-            <h4 style="color: #c084fc">Spectrum</h4>
+          <div class="team-card spectrum">
+            <h4>Spectrum</h4>
             <div class="team-num">Team 3847</div>
             <p style="font-size: 0.8rem; color: var(--text-muted);">Houston, TX</p>
           </div>
-          <div class="team-card" style="border-top: 3px solid #ffffff;">
-            <h4 style="color: #ffffff">Texas Torque & Turbo</h4>
+          <div class="team-card torque">
+            <h4>Texas Torque & Turbo</h4>
             <div class="team-num">Teams 1477 & 7492</div>
             <p style="font-size: 0.8rem; color: var(--text-muted);">The Woodlands, TX</p>
           </div>
