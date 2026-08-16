@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Texas Mentor Workshop 2026 | FRC Strategy, Culture, CAD & AI Guide</title>
+  <meta name="description" content="Comprehensive FRC mentor guide and interactive workshop site presented by Pearadox 5414, Spectrum 3847, and Texas Torque 1477/7492.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header / Navigation Bar -->
+  <header class="site-header">
+    <div class="header-container">
+      <div class="brand-section">
+        <a href="#" class="logo-badge" id="brandHomeBtn">
+          <div class="logo-icon">TX</div>
+          <span>Texas Mentor Workshop <span style="color: var(--accent)">2026</span></span>
+        </a>
+        <div class="team-pill-group">
+          <span class="team-pill pearadox" title="Pearadox Robotics">5414</span>
+          <span class="team-pill spectrum" title="Spectrum Robotics">3847</span>
+          <span class="team-pill torque" title="Texas Torque & Turbo">1477 / 7492</span>
+        </div>
+      </div>
+
+      <!-- Main Navigation Tabs -->
+      <nav class="nav-tabs" role="tablist">
+        <button class="nav-tab-btn active" id="tabSlideView" data-view="slide">
+          <span>🖥️</span> Presentation
+        </button>
+        <button class="nav-tab-btn" id="tabGuideView" data-view="guide">
+          <span>📖</span> Handbook & Guide
+        </button>
+        <button class="nav-tab-btn" id="tabToolsView" data-view="tools">
+          <span>🛠️</span> Interactive Tools
+        </button>
+        <button class="nav-tab-btn" id="tabResourcesView" data-view="resources">
+          <span>🔗</span> Resources
+        </button>
+      </nav>
+
+      <!-- Action Controls -->
+      <div class="header-actions">
+        <button class="btn-icon" id="themeToggleBtn" title="Toggle Light/Dark Theme" aria-label="Toggle theme">
+          <span id="themeIcon">☀️</span>
+        </button>
+        <a href="https://github.com/allengregoryiv/2026-TX-MentorWorkshop" target="_blank" rel="noopener noreferrer" class="btn-github">
+          <svg height="16" width="16" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"></path></svg>
+          <span>GitHub</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main class="main-wrapper">
+    <!-- VIEW 1: PRESENTATION SLIDE MODE -->
+    <section id="viewSlide" class="view-section">
+      <div class="slide-view-container">
+        <!-- Slide Progress Bar -->
+        <div class="slide-progress-container">
+          <div class="slide-progress-fill" id="slideProgressBar"></div>
+        </div>
+
+        <!-- Slide Stage Card -->
+        <div class="slide-stage-card" id="slideStageCard">
+          <div class="slide-header" id="slideHeader">
+            <div>
+              <div class="slide-category-badge" id="slideCategory">CATEGORY</div>
+              <h2 class="slide-title" id="slideTitle">Slide Title</h2>
+            </div>
+            <div class="slide-number-pill" id="slideCounter">1 / 39</div>
+          </div>
+          <div class="slide-content-body" id="slideContentBody">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+
+        <!-- Slide Controls Bar -->
+        <div class="slide-controls-bar">
+          <div class="controls-left">
+            <button class="btn-control" id="prevSlideBtn" title="Previous Slide (Left Arrow)">◀ Prev</button>
+            <button class="btn-control" id="nextSlideBtn" title="Next Slide (Right Arrow or Space)">Next ▶</button>
+            <button class="btn-control" id="gridModalOpenBtn" title="Slide Overview Grid (G)">
+              <span>▦</span> Grid
+            </button>
+          </div>
+
+          <div class="controls-center">
+            <select class="slide-picker-select" id="slideSelectDropdown" aria-label="Jump to slide">
+              <!-- Options populated by JS -->
+            </select>
+          </div>
+
+          <div class="controls-right">
+            <button class="btn-control" id="fullscreenToggleBtn" title="Toggle Fullscreen (F)">
+              <span>⛶</span> Fullscreen
+            </button>
+          </div>
+        </div>
+
+        <!-- Speaker Notes / Context Drawer -->
+        <div class="notes-drawer">
+          <div class="notes-drawer-header">
+            <span>💡 Mentor Key Insights & Context</span>
+          </div>
+          <div class="notes-drawer-body" id="slideNotesBody">
+            <!-- Notes text rendered by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 2: COMPREHENSIVE HANDBOOK & GUIDE MODE -->
+    <section id="viewGuide" class="view-section" style="display: none;">
+      <div class="guide-view-container">
+        <!-- Sticky Sidebar Navigation -->
+        <aside class="guide-sidebar">
+          <input type="text" class="guide-search-input" id="guideSearchInput" placeholder="🔍 Search topics, notes, links...">
+          <ul class="sidebar-nav-list" id="guideSidebarNav">
+            <!-- Populated by JS -->
+          </ul>
+        </aside>
+
+        <!-- Main Guide Content -->
+        <div class="guide-content-area" id="guideContentArea">
+          <div class="guide-hero-banner">
+            <h1>Texas Mentor Workshop Handbook</h1>
+            <p class="guide-hero-subtitle">
+              A comprehensive playbook for FIRST Robotics Competition teams, curated by mentors from Pearadox (5414), Spectrum (3847), and Texas Torque (1477 / 7492).
+            </p>
+          </div>
+
+          <div id="guideChaptersList">
+            <!-- Chapters rendered by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 3: INTERACTIVE TOOLS -->
+    <section id="viewTools" class="view-section" style="display: none;">
+      <div class="guide-content-area">
+        <!-- Tool 1: Little Dog Resource Matrix -->
+        <div class="guide-chapter-card">
+          <div class="guide-chapter-header">
+            <h2 class="guide-chapter-title">
+              <span class="chapter-badge">Tool 1</span>
+              Little Dog Robotics Resource Trade Matrix
+            </h2>
+            <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 0.4rem;">
+              Credit: Katie Widen (2020). Find out how to trade what your team has in abundance for what you need.
+            </p>
+          </div>
+
+          <div class="interactive-matrix-tool">
+            <div class="matrix-table-wrapper">
+              <table class="matrix-table">
+                <thead>
+                  <tr>
+                    <th rowspan="2" style="vertical-align: middle;">Need \ Have</th>
+                    <th>Time</th>
+                    <th>Money</th>
+                    <th>Equipment</th>
+                    <th>Experience</th>
+                    <th>Network</th>
+                    <th>Knowledge</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th>Time</th>
+                    <td class="matrix-cell-empty">-</td>
+                    <td><strong>Buy it</strong> (COTS parts, pre-assembled)</td>
+                    <td><strong>Hack it</strong> (Rapid prototypes, power tools)</td>
+                    <td><strong>Use outside time</strong> (Off-hours prep)</td>
+                    <td><strong>Ask for Help</strong> (Borrow spares, CAD reviews)</td>
+                    <td><strong>Reduce Scope</strong> (Focus on fewer mechanisms)</td>
+                  </tr>
+                  <tr>
+                    <th>Money</th>
+                    <td><strong>Make it</strong> (In-house machining)</td>
+                    <td class="matrix-cell-empty">-</td>
+                    <td><strong>Build it</strong> (Wood/laser cutting)</td>
+                    <td><strong>Re-use old stock</strong> (Spare metal, shafts)</td>
+                    <td><strong>Ask for Help</strong> (Sponsors & local grants)</td>
+                    <td><strong>Meticulous Planning</strong> (Order BOM once)</td>
+                  </tr>
+                  <tr>
+                    <th>Equipment</th>
+                    <td><strong>Modified Processes</strong> (Hand tools, 3D printing)</td>
+                    <td><strong>Outsource / Buy parts</strong> (Send to sponsor laser)</td>
+                    <td class="matrix-cell-empty">-</td>
+                    <td><strong>Redesign for your tools</strong> (Tube & gusset)</td>
+                    <td><strong>Ask for Help</strong> (Machine at friend team's shop)</td>
+                    <td><strong>Creative Solutions</strong> (ProtoPipe, COTS)</td>
+                  </tr>
+                  <tr>
+                    <th>Experience</th>
+                    <td><strong>Research & Prototype</strong></td>
+                    <td><strong>Buy parts/stock for prototypes</strong></td>
+                    <td><strong>Build it many times</strong></td>
+                    <td class="matrix-cell-empty">-</td>
+                    <td><strong>Ask for Help</strong> (CD, Discord, mentors)</td>
+                    <td><strong>Reduce Scope</strong> (Build an Everybot)</td>
+                  </tr>
+                  <tr>
+                    <th>Network</th>
+                    <td><strong>Prototype everything</strong></td>
+                    <td><strong>Utilize vendor support</strong></td>
+                    <td><strong>Build lots of prototypes</strong></td>
+                    <td><strong>Internal Design Reviews</strong></td>
+                    <td class="matrix-cell-empty">-</td>
+                    <td><strong>Explore past solutions</strong> (CAD Collection, Behind the Bumpers)</td>
+                  </tr>
+                  <tr>
+                    <th>Knowledge</th>
+                    <td><strong>Research & Prototype</strong></td>
+                    <td><strong>Acquire team sub-assemblies</strong></td>
+                    <td><strong>Iterate on projects</strong></td>
+                    <td><strong>Off-season projects</strong></td>
+                    <td><strong>Ask for feedback</strong></td>
+                    <td class="matrix-cell-empty">-</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tool 2: Powerhouse Pyramid Explorer -->
+        <div class="guide-chapter-card">
+          <div class="guide-chapter-header">
+            <h2 class="guide-chapter-title">
+              <span class="chapter-badge">Tool 2</span>
+              The Powerhouse Pyramid Explorer
+            </h2>
+            <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 0.4rem;">
+              By Steph & Evan Morrison (FRC 4911 / 2910). Prioritize robot reliability and driver hours before mechanism complexity.
+            </p>
+          </div>
+
+          <div class="pyramid-container">
+            <div class="pyramid-tier tier-9">
+              <span class="tier-label">Operational Mastery</span>
+              <span class="tier-pick">Championship Winner / Powerhouse</span>
+            </div>
+            <div class="pyramid-tier tier-8">
+              <span class="tier-label">Elite Autonomous + Elite Scoring</span>
+              <span class="tier-pick">DCMP Subdivision Favorite</span>
+            </div>
+            <div class="pyramid-tier tier-7">
+              <span class="tier-label">Advanced Autonomous</span>
+              <span class="tier-pick">D/R Favorite / DCMP Captain</span>
+            </div>
+            <div class="pyramid-tier tier-6">
+              <span class="tier-label">Advanced Scoring</span>
+              <span class="tier-pick">DCMP/CMP Captain / 1st Pick</span>
+            </div>
+            <div class="pyramid-tier tier-5">
+              <span class="tier-label">Intermediate Autonomous</span>
+              <span class="tier-pick">D/R High Seed / Early 1st Round Pick</span>
+            </div>
+            <div class="pyramid-tier tier-4">
+              <span class="tier-label">Operational Proficiency</span>
+              <span class="tier-pick">DCMP / CMP Early 2nd Round Pick</span>
+            </div>
+            <div class="pyramid-tier tier-3">
+              <span class="tier-label">Intermediate Scoring</span>
+              <span class="tier-pick">D/R Captain or Late 1st Round Pick</span>
+            </div>
+            <div class="pyramid-tier tier-2">
+              <span class="tier-label">Basic Autonomous</span>
+              <span class="tier-pick">Late 1st Round D/R Pick</span>
+            </div>
+            <div class="pyramid-tier tier-1">
+              <span class="tier-label">Basic Scoring</span>
+              <span class="tier-pick">Early 2nd Round D/R Pick</span>
+            </div>
+            <div class="pyramid-tier tier-0">
+              <span class="tier-label">Basic Mobility</span>
+              <span class="tier-pick">Late 2nd Round D/R Pick</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tool 3: 2026/2027 Control System CAN Bus Planner -->
+        <div class="guide-chapter-card">
+          <div class="guide-chapter-header">
+            <h2 class="guide-chapter-title">
+              <span class="chapter-badge">Tool 3</span>
+              SystemCore 5 CAN-Bus Architecture Planner
+            </h2>
+            <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 0.4rem;">
+              Recommended allocation for the upcoming SystemCore controller to isolate failure domains.
+            </p>
+          </div>
+
+          <div class="canbus-grid">
+            <div class="canbus-card shared">
+              <span class="canbus-badge">CAN Bus 0 & 1</span>
+              <h4>Intake & Sensors</h4>
+              <p style="font-size: 0.85rem; color: var(--text-muted);">
+                Shared SPI Bus. Use for intake rollers, ground feed motors, beam break sensors, and LED controllers.
+              </p>
+            </div>
+            <div class="canbus-card dedicated">
+              <span class="canbus-badge">CAN Bus 2 (Dedicated SPI)</span>
+              <h4>Drivetrain Swerve Modules</h4>
+              <p style="font-size: 0.85rem; color: var(--text-muted);">
+                Dedicated SPI hardware controller. Reserve exclusively for 4x Drive and 4x Azimuth swerve motors + CANcoders.
+              </p>
+            </div>
+            <div class="canbus-card shared">
+              <span class="canbus-badge">CAN Bus 3 & 4</span>
+              <h4>Shooter & Elevator</h4>
+              <p style="font-size: 0.85rem; color: var(--text-muted);">
+                Shared SPI Bus. High-power mechanisms (flywheels, climbers, elevator stages). Keep energy chain wires isolated!
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tool 4: AI Quality Rubric Calculator -->
+        <div class="guide-chapter-card">
+          <div class="guide-chapter-header">
+            <h2 class="guide-chapter-title">
+              <span class="chapter-badge">Tool 4</span>
+              AI Software Development Quality Rubric
+            </h2>
+            <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 0.4rem;">
+              The Pearadox quality rubric when building web apps and infrastructure with AI coding agents.
+            </p>
+          </div>
+
+          <div class="rubric-grid">
+            <div class="rubric-stat-card">
+              <div class="rubric-percent">30%</div>
+              <div class="rubric-name">Security</div>
+              <div class="rubric-desc">Row Level Security (RLS), auth tokens, secrets in .env only</div>
+            </div>
+            <div class="rubric-stat-card">
+              <div class="rubric-percent">20%</div>
+              <div class="rubric-name">Error Handling</div>
+              <div class="rubric-desc">Offline fallbacks, input validation, failure resilience</div>
+            </div>
+            <div class="rubric-stat-card">
+              <div class="rubric-percent">20%</div>
+              <div class="rubric-name">Functionality</div>
+              <div class="rubric-desc">"It works" is only one fifth of "it ships"</div>
+            </div>
+            <div class="rubric-stat-card">
+              <div class="rubric-percent">15%</div>
+              <div class="rubric-name">Testing</div>
+              <div class="rubric-desc">Unit tests for table schemas, SSO cookies, API bounds</div>
+            </div>
+            <div class="rubric-stat-card">
+              <div class="rubric-percent">15%</div>
+              <div class="rubric-name">Code Quality</div>
+              <div class="rubric-desc">Clean types, maintainability, updated docs</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 4: RESOURCE DIRECTORY -->
+    <section id="viewResources" class="view-section" style="display: none;">
+      <div class="resource-view-container">
+        <div class="guide-hero-banner">
+          <h1>Curated FRC Mentorship Resources</h1>
+          <p class="guide-hero-subtitle">
+            Essential websites, CAD repositories, calculators, scouting tools, and training guides recommended at the Texas Mentor Workshop.
+          </p>
+        </div>
+
+        <div class="resource-category-grid" id="resourceCategoryGrid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Slide Overview Grid Modal -->
+  <div class="modal-overlay" id="gridModal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 class="modal-title">Jump to Slide</h3>
+        <button class="btn-icon" id="gridModalCloseBtn" aria-label="Close modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="slide-grid" id="slideGridContainer">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-teams">
+        <a href="https://pearadox5414.weebly.com" target="_blank" rel="noopener noreferrer" class="footer-team-link">
+          Pearadox #5414
+        </a>
+        <span>•</span>
+        <a href="https://spectrum3847.org" target="_blank" rel="noopener noreferrer" class="footer-team-link">
+          Spectrum #3847
+        </a>
+        <span>•</span>
+        <a href="https://texastorque.org" target="_blank" rel="noopener noreferrer" class="footer-team-link">
+          Texas Torque #1477 & #7492
+        </a>
+      </div>
+      <p class="footer-meta">
+        Texas Mentor Workshop 2026 • Published to GitHub Pages • Open Source under MIT License
+      </p>
+    </div>
+  </footer>
+
+  <script src="slides-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
