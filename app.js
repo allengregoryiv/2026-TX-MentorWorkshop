@@ -205,13 +205,13 @@ function renderSlide(index) {
             <div class="team-num">Team 5414</div>
             <p style="font-size: 0.8rem; color: var(--text-muted);">Pearland, TX</p>
           </div>
-          <div class="team-card" style="border-top: 3px solid var(--spectrum-cyan);">
-            <h4 style="color: var(--spectrum-cyan)">Spectrum</h4>
+          <div class="team-card" style="border-top: 3px solid #a855f7;">
+            <h4 style="color: #c084fc">Spectrum</h4>
             <div class="team-num">Team 3847</div>
             <p style="font-size: 0.8rem; color: var(--text-muted);">Houston, TX</p>
           </div>
-          <div class="team-card" style="border-top: 3px solid var(--torque-orange);">
-            <h4 style="color: var(--torque-orange)">Texas Torque & Turbo</h4>
+          <div class="team-card" style="border-top: 3px solid #ffffff;">
+            <h4 style="color: #ffffff">Texas Torque & Turbo</h4>
             <div class="team-num">Teams 1477 & 7492</div>
             <p style="font-size: 0.8rem; color: var(--text-muted);">The Woodlands, TX</p>
           </div>
